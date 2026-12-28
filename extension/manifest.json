@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Crunchy Sync",
+  "version": "0.2.0",
+  "description": "Watch Crunchyroll in sync with friends, each on your own account.",
+  "minimum_chrome_version": "116",
+  "permissions": ["storage", "offscreen"],
+  "host_permissions": ["https://*.crunchyroll.com/*"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_popup": "popup.html" },
+  "content_scripts": [{
+    "matches": ["https://*.crunchyroll.com/*"],
+    "js": ["content.js"],
+    "run_at": "document_start",
+    "all_frames": true
+  }]
+}

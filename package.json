@@ -1,0 +1,16 @@
+{
+  "name": "crunchy-sync",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node test/e2e.js"
+  },
+  "devDependencies": {
+    "peer": "^1.0.2",
+    "peerjs": "^1.5.5",
+    "playwright": "^1.66.1"
+  }
+}
